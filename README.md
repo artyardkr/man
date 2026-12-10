@@ -6,3 +6,5 @@
 - 프로젝터용 발표 화면: `index.html#screen` (진행자 화면에서 '프로젝터용 새 탭 열기')
 
 진행 상황은 브라우저(localStorage)에 저장됩니다. 같은 브라우저의 두 탭은 자동으로 연동됩니다.
+
+githubpage link:https://artyardkr.github.io/man/
